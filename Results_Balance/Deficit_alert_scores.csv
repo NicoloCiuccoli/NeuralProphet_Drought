@@ -1,5 +1,21 @@
-Case,Threshold,Period,Hits,Misses,False_alarms,CSI
-Without reuse,0.1,Validation,4,0,2,0.6666666666666666
-Without reuse,0.1,Test,2,0,2,0.5
-With reuse,0.1,Validation,4,0,2,0.6666666666666666
-With reuse,0.1,Test,1,1,1,0.3333333333333333
+Case,Method,Threshold,Period,Observed_deficits,Hits,Misses,False_alarms,CSI
+Without reuse,NeuralProphet,0.3,Validation,4,3,1,0,0.75
+Without reuse,NeuralProphet,0.3,Test,2,0,2,1,0.0
+Without reuse,SARIMA,0.1,Validation,4,4,0,1,0.8
+Without reuse,SARIMA,0.1,Test,2,1,1,3,0.2
+Without reuse,ARIMA,0.1,Validation,4,3,1,1,0.6
+Without reuse,ARIMA,0.1,Test,2,1,1,4,0.16666666666666666
+Without reuse,Calendar-month frequency,0.95,Validation,4,0,4,0,0.0
+Without reuse,Calendar-month frequency,0.95,Test,2,0,2,0,0.0
+Without reuse,Previous-month balance rule,-0.659,Validation,4,3,1,1,0.6
+Without reuse,Previous-month balance rule,-0.659,Test,2,0,2,0,0.0
+With reuse,NeuralProphet,0.3,Validation,4,3,1,0,0.75
+With reuse,NeuralProphet,0.3,Test,2,0,2,1,0.0
+With reuse,SARIMA,0.2,Validation,4,3,1,0,0.75
+With reuse,SARIMA,0.2,Test,2,1,1,2,0.25
+With reuse,ARIMA,0.1,Validation,4,3,1,1,0.6
+With reuse,ARIMA,0.1,Test,2,1,1,4,0.16666666666666666
+With reuse,Calendar-month frequency,0.95,Validation,4,0,4,0,0.0
+With reuse,Calendar-month frequency,0.95,Test,2,0,2,0,0.0
+With reuse,Previous-month balance rule,-0.52,Validation,4,3,1,1,0.6
+With reuse,Previous-month balance rule,-0.52,Test,2,0,2,0,0.0

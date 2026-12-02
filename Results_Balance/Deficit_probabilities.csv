@@ -1,73 +1,361 @@
-Period,Case,ds,Probability,Reference,Deficit
-Validation,Without reuse,2020-01-01,0.0,0.0,0
-Validation,Without reuse,2020-02-01,0.05,0.0,0
-Validation,Without reuse,2020-03-01,0.05,0.0,0
-Validation,Without reuse,2020-04-01,0.0,0.0,0
-Validation,Without reuse,2020-05-01,0.0,0.0,0
-Validation,Without reuse,2020-06-01,0.25,0.0,1
-Validation,Without reuse,2020-07-01,0.6,0.0,1
-Validation,Without reuse,2020-08-01,0.15,0.0,1
-Validation,Without reuse,2020-09-01,0.1,0.0,1
-Validation,Without reuse,2020-10-01,0.15,0.0,0
-Validation,Without reuse,2020-11-01,0.1,0.14285714285714285,0
-Validation,Without reuse,2020-12-01,0.05,0.14285714285714285,0
-Validation,Without reuse,2021-01-01,0.0,0.0,0
-Validation,Without reuse,2021-02-01,0.0,0.0,0
-Validation,Without reuse,2021-03-01,0.0,0.0,0
-Validation,Without reuse,2021-04-01,0.0,0.0,0
-Validation,Without reuse,2021-05-01,0.0,0.0,0
-Validation,Without reuse,2021-06-01,0.0,0.0,0
-Validation,With reuse,2020-01-01,0.0,0.0,0
-Validation,With reuse,2020-02-01,0.05,0.0,0
-Validation,With reuse,2020-03-01,0.0,0.0,0
-Validation,With reuse,2020-04-01,0.0,0.0,0
-Validation,With reuse,2020-05-01,0.0,0.0,0
-Validation,With reuse,2020-06-01,0.1,0.0,1
-Validation,With reuse,2020-07-01,0.55,0.0,1
-Validation,With reuse,2020-08-01,0.1,0.0,1
-Validation,With reuse,2020-09-01,0.1,0.0,1
-Validation,With reuse,2020-10-01,0.15,0.0,0
-Validation,With reuse,2020-11-01,0.1,0.0,0
-Validation,With reuse,2020-12-01,0.05,0.14285714285714285,0
-Validation,With reuse,2021-01-01,0.0,0.0,0
-Validation,With reuse,2021-02-01,0.0,0.0,0
-Validation,With reuse,2021-03-01,0.0,0.0,0
-Validation,With reuse,2021-04-01,0.0,0.0,0
-Validation,With reuse,2021-05-01,0.0,0.0,0
-Validation,With reuse,2021-06-01,0.0,0.0,0
-Test,Without reuse,2021-07-01,0.0,0.125,0
-Test,Without reuse,2021-08-01,0.0,0.125,0
-Test,Without reuse,2021-09-01,0.1,0.125,0
-Test,Without reuse,2021-10-01,0.25,0.0,0
-Test,Without reuse,2021-11-01,0.0,0.125,0
-Test,Without reuse,2021-12-01,0.0,0.125,0
-Test,Without reuse,2022-01-01,0.0,0.0,0
-Test,Without reuse,2022-02-01,0.0,0.0,0
-Test,Without reuse,2022-03-01,0.05,0.0,0
-Test,Without reuse,2022-04-01,0.0,0.0,0
-Test,Without reuse,2022-05-01,0.0,0.0,0
-Test,Without reuse,2022-06-01,0.0,0.1111111111111111,0
-Test,Without reuse,2022-07-01,0.0,0.125,0
-Test,Without reuse,2022-08-01,0.0,0.125,0
-Test,Without reuse,2022-09-01,0.0,0.125,0
-Test,Without reuse,2022-10-01,0.05,0.0,0
-Test,Without reuse,2022-11-01,0.1,0.125,1
-Test,Without reuse,2022-12-01,0.25,0.125,1
-Test,With reuse,2021-07-01,0.0,0.125,0
-Test,With reuse,2021-08-01,0.0,0.125,0
-Test,With reuse,2021-09-01,0.05,0.125,0
-Test,With reuse,2021-10-01,0.25,0.0,0
-Test,With reuse,2021-11-01,0.0,0.0,0
-Test,With reuse,2021-12-01,0.0,0.125,0
-Test,With reuse,2022-01-01,0.0,0.0,0
-Test,With reuse,2022-02-01,0.0,0.0,0
-Test,With reuse,2022-03-01,0.05,0.0,0
-Test,With reuse,2022-04-01,0.0,0.0,0
-Test,With reuse,2022-05-01,0.0,0.0,0
-Test,With reuse,2022-06-01,0.0,0.1111111111111111,0
-Test,With reuse,2022-07-01,0.0,0.125,0
-Test,With reuse,2022-08-01,0.0,0.125,0
-Test,With reuse,2022-09-01,0.0,0.125,0
-Test,With reuse,2022-10-01,0.05,0.0,0
-Test,With reuse,2022-11-01,0.05,0.0,1
-Test,With reuse,2022-12-01,0.2,0.125,1
+Period,Case,ds,Deficit,Method,Forecast_balance,Probability,Pool_size
+Validation,Without reuse,2020-01-01,0,NeuralProphet,5.607983269357162,0.0,36.0
+Validation,Without reuse,2020-02-01,0,NeuralProphet,8.48767735934089,0.0,36.0
+Validation,Without reuse,2020-03-01,0,NeuralProphet,5.8792791324904625,0.0,36.0
+Validation,Without reuse,2020-04-01,0,NeuralProphet,12.278524445082734,0.0,36.0
+Validation,Without reuse,2020-05-01,0,NeuralProphet,8.097275261349944,0.0,36.0
+Validation,Without reuse,2020-06-01,1,NeuralProphet,7.385665007650399,0.0,36.0
+Validation,Without reuse,2020-07-01,1,NeuralProphet,0.629451086446012,0.5,36.0
+Validation,Without reuse,2020-08-01,1,NeuralProphet,1.564688523700127,0.4,36.0
+Validation,Without reuse,2020-09-01,1,NeuralProphet,2.7347191881571598,0.3,36.0
+Validation,Without reuse,2020-10-01,0,NeuralProphet,3.797313815642677,0.15,36.0
+Validation,Without reuse,2020-11-01,0,NeuralProphet,5.190644656086746,0.05,36.0
+Validation,Without reuse,2020-12-01,0,NeuralProphet,8.222210123054964,0.0,36.0
+Validation,Without reuse,2021-01-01,0,NeuralProphet,8.314506813773821,0.0,36.0
+Validation,Without reuse,2021-02-01,0,NeuralProphet,12.338375578258065,0.0,36.0
+Validation,Without reuse,2021-03-01,0,NeuralProphet,18.99046921506091,0.0,36.0
+Validation,Without reuse,2021-04-01,0,NeuralProphet,16.13720259617436,0.0,36.0
+Validation,Without reuse,2021-05-01,0,NeuralProphet,8.679391255109017,0.0,36.0
+Validation,Without reuse,2021-06-01,0,NeuralProphet,9.720568412696327,0.0,36.0
+Validation,Without reuse,2020-01-01,0,SARIMA,7.718258228464637,0.0,36.0
+Validation,Without reuse,2020-02-01,0,SARIMA,10.962936655036183,0.0,36.0
+Validation,Without reuse,2020-03-01,0,SARIMA,8.876201810050434,0.0,36.0
+Validation,Without reuse,2020-04-01,0,SARIMA,11.683473950422767,0.0,36.0
+Validation,Without reuse,2020-05-01,0,SARIMA,14.703249409954376,0.0,36.0
+Validation,Without reuse,2020-06-01,1,SARIMA,3.9881756064507345,0.1,36.0
+Validation,Without reuse,2020-07-01,1,SARIMA,2.520986869058832,0.25,36.0
+Validation,Without reuse,2020-08-01,1,SARIMA,2.8244347870607616,0.25,36.0
+Validation,Without reuse,2020-09-01,1,SARIMA,2.7493290109212323,0.25,36.0
+Validation,Without reuse,2020-10-01,0,SARIMA,3.3283715602879953,0.15,36.0
+Validation,Without reuse,2020-11-01,0,SARIMA,6.32058916346714,0.0,36.0
+Validation,Without reuse,2020-12-01,0,SARIMA,6.57499116240823,0.0,36.0
+Validation,Without reuse,2021-01-01,0,SARIMA,6.513694360488927,0.0,36.0
+Validation,Without reuse,2021-02-01,0,SARIMA,16.72487980960714,0.0,36.0
+Validation,Without reuse,2021-03-01,0,SARIMA,16.965204591895695,0.0,36.0
+Validation,Without reuse,2021-04-01,0,SARIMA,14.109329087135775,0.0,36.0
+Validation,Without reuse,2021-05-01,0,SARIMA,8.817039062635342,0.0,36.0
+Validation,Without reuse,2021-06-01,0,SARIMA,7.684672440757964,0.0,36.0
+Validation,Without reuse,2020-01-01,0,ARIMA,8.605068590465986,0.0,36.0
+Validation,Without reuse,2020-02-01,0,ARIMA,6.539523695592987,0.0,36.0
+Validation,Without reuse,2020-03-01,0,ARIMA,6.119177520308857,0.0,36.0
+Validation,Without reuse,2020-04-01,0,ARIMA,10.80283371068742,0.0,36.0
+Validation,Without reuse,2020-05-01,0,ARIMA,13.005412949593136,0.0,36.0
+Validation,Without reuse,2020-06-01,1,ARIMA,6.416108015960077,0.0,36.0
+Validation,Without reuse,2020-07-01,1,ARIMA,3.256003634789478,0.25,36.0
+Validation,Without reuse,2020-08-01,1,ARIMA,4.287985127401526,0.15,36.0
+Validation,Without reuse,2020-09-01,1,ARIMA,3.438395253691574,0.2,36.0
+Validation,Without reuse,2020-10-01,0,ARIMA,4.455667019846139,0.15,36.0
+Validation,Without reuse,2020-11-01,0,ARIMA,4.923953367960543,0.05,36.0
+Validation,Without reuse,2020-12-01,0,ARIMA,6.945238593704268,0.0,36.0
+Validation,Without reuse,2021-01-01,0,ARIMA,7.244082330623767,0.0,36.0
+Validation,Without reuse,2021-02-01,0,ARIMA,13.024615448327136,0.0,36.0
+Validation,Without reuse,2021-03-01,0,ARIMA,14.540438853562037,0.0,36.0
+Validation,Without reuse,2021-04-01,0,ARIMA,13.347213938729778,0.0,36.0
+Validation,Without reuse,2021-05-01,0,ARIMA,7.422917866366968,0.0,36.0
+Validation,Without reuse,2021-06-01,0,ARIMA,10.487720220664636,0.0,36.0
+Validation,Without reuse,2020-01-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-02-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-03-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-04-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-05-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-06-01,1,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-07-01,1,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-08-01,1,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-09-01,1,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-10-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-11-01,0,Calendar-month frequency,,0.14285714285714285,84.0
+Validation,Without reuse,2020-12-01,0,Calendar-month frequency,,0.14285714285714285,84.0
+Validation,Without reuse,2021-01-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2021-02-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2021-03-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2021-04-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2021-05-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2021-06-01,0,Calendar-month frequency,,0.0,84.0
+Validation,Without reuse,2020-01-01,0,Previous-month balance rule,6.771779104507434,,
+Validation,Without reuse,2020-02-01,0,Previous-month balance rule,4.521009479109234,,
+Validation,Without reuse,2020-03-01,0,Previous-month balance rule,2.6454659298164422,,
+Validation,Without reuse,2020-04-01,0,Previous-month balance rule,8.008490996789973,,
+Validation,Without reuse,2020-05-01,0,Previous-month balance rule,13.788272434857408,,
+Validation,Without reuse,2020-06-01,1,Previous-month balance rule,7.27523768497062,,
+Validation,Without reuse,2020-07-01,1,Previous-month balance rule,-0.6592190990054251,,
+Validation,Without reuse,2020-08-01,1,Previous-month balance rule,-1.2460869368256227,,
+Validation,Without reuse,2020-09-01,1,Previous-month balance rule,-1.4811339819717362,,
+Validation,Without reuse,2020-10-01,0,Previous-month balance rule,-0.8869935880997476,,
+Validation,Without reuse,2020-11-01,0,Previous-month balance rule,0.31788605484518034,,
+Validation,Without reuse,2020-12-01,0,Previous-month balance rule,2.9958638258724855,,
+Validation,Without reuse,2021-01-01,0,Previous-month balance rule,5.113775590138593,,
+Validation,Without reuse,2021-02-01,0,Previous-month balance rule,12.129607451999714,,
+Validation,Without reuse,2021-03-01,0,Previous-month balance rule,17.469142782202425,,
+Validation,Without reuse,2021-04-01,0,Previous-month balance rule,16.857690042145748,,
+Validation,Without reuse,2021-05-01,0,Previous-month balance rule,9.274699513451754,,
+Validation,Without reuse,2021-06-01,0,Previous-month balance rule,9.103649531066417,,
+Validation,With reuse,2020-01-01,0,NeuralProphet,5.678267313646584,0.0,36.0
+Validation,With reuse,2020-02-01,0,NeuralProphet,8.559128733755593,0.0,36.0
+Validation,With reuse,2020-03-01,0,NeuralProphet,5.94420915134895,0.0,36.0
+Validation,With reuse,2020-04-01,0,NeuralProphet,12.414493585593807,0.0,36.0
+Validation,With reuse,2020-05-01,0,NeuralProphet,8.219467047068155,0.0,36.0
+Validation,With reuse,2020-06-01,1,NeuralProphet,7.528786914649334,0.0,36.0
+Validation,With reuse,2020-07-01,1,NeuralProphet,0.7687418594652691,0.45,36.0
+Validation,With reuse,2020-08-01,1,NeuralProphet,1.7116196407963988,0.4,36.0
+Validation,With reuse,2020-09-01,1,NeuralProphet,2.867496815871339,0.3,36.0
+Validation,With reuse,2020-10-01,0,NeuralProphet,3.864199852039203,0.15,36.0
+Validation,With reuse,2020-11-01,0,NeuralProphet,5.257358209745982,0.05,36.0
+Validation,With reuse,2020-12-01,0,NeuralProphet,8.299732081390454,0.0,36.0
+Validation,With reuse,2021-01-01,0,NeuralProphet,8.384790858063244,0.0,36.0
+Validation,With reuse,2021-02-01,0,NeuralProphet,12.409826952672768,0.0,36.0
+Validation,With reuse,2021-03-01,0,NeuralProphet,19.055399233919395,0.0,36.0
+Validation,With reuse,2021-04-01,0,NeuralProphet,16.273171736685434,0.0,36.0
+Validation,With reuse,2021-05-01,0,NeuralProphet,8.801583040827229,0.0,36.0
+Validation,With reuse,2021-06-01,0,NeuralProphet,9.863690319695262,0.0,36.0
+Validation,With reuse,2020-01-01,0,SARIMA,7.788542272754059,0.0,36.0
+Validation,With reuse,2020-02-01,0,SARIMA,11.034388029450886,0.0,36.0
+Validation,With reuse,2020-03-01,0,SARIMA,8.94113182890892,0.0,36.0
+Validation,With reuse,2020-04-01,0,SARIMA,11.81944309093384,0.0,36.0
+Validation,With reuse,2020-05-01,0,SARIMA,14.825441195672587,0.0,36.0
+Validation,With reuse,2020-06-01,1,SARIMA,4.13129751344967,0.0,36.0
+Validation,With reuse,2020-07-01,1,SARIMA,2.660277642078089,0.25,36.0
+Validation,With reuse,2020-08-01,1,SARIMA,2.9713659041570337,0.2,36.0
+Validation,With reuse,2020-09-01,1,SARIMA,2.8821066386354115,0.2,36.0
+Validation,With reuse,2020-10-01,0,SARIMA,3.3952575966845213,0.15,36.0
+Validation,With reuse,2020-11-01,0,SARIMA,6.387302717126377,0.0,36.0
+Validation,With reuse,2020-12-01,0,SARIMA,6.65251312074372,0.0,36.0
+Validation,With reuse,2021-01-01,0,SARIMA,6.583978404778349,0.0,36.0
+Validation,With reuse,2021-02-01,0,SARIMA,16.79633118402184,0.0,36.0
+Validation,With reuse,2021-03-01,0,SARIMA,17.030134610754182,0.0,36.0
+Validation,With reuse,2021-04-01,0,SARIMA,14.245298227646847,0.0,36.0
+Validation,With reuse,2021-05-01,0,SARIMA,8.939230848353553,0.0,36.0
+Validation,With reuse,2021-06-01,0,SARIMA,7.8277943477569,0.0,36.0
+Validation,With reuse,2020-01-01,0,ARIMA,8.67535263475541,0.0,36.0
+Validation,With reuse,2020-02-01,0,ARIMA,6.61097507000769,0.0,36.0
+Validation,With reuse,2020-03-01,0,ARIMA,6.184107539167345,0.0,36.0
+Validation,With reuse,2020-04-01,0,ARIMA,10.938802851198492,0.0,36.0
+Validation,With reuse,2020-05-01,0,ARIMA,13.127604735311348,0.0,36.0
+Validation,With reuse,2020-06-01,1,ARIMA,6.5592299229590125,0.0,36.0
+Validation,With reuse,2020-07-01,1,ARIMA,3.395294407808735,0.2,36.0
+Validation,With reuse,2020-08-01,1,ARIMA,4.434916244497797,0.15,36.0
+Validation,With reuse,2020-09-01,1,ARIMA,3.571172881405753,0.2,36.0
+Validation,With reuse,2020-10-01,0,ARIMA,4.522553056242665,0.1,36.0
+Validation,With reuse,2020-11-01,0,ARIMA,4.99066692161978,0.0,36.0
+Validation,With reuse,2020-12-01,0,ARIMA,7.022760552039758,0.0,36.0
+Validation,With reuse,2021-01-01,0,ARIMA,7.314366374913189,0.0,36.0
+Validation,With reuse,2021-02-01,0,ARIMA,13.09606682274184,0.0,36.0
+Validation,With reuse,2021-03-01,0,ARIMA,14.605368872420524,0.0,36.0
+Validation,With reuse,2021-04-01,0,ARIMA,13.48318307924085,0.0,36.0
+Validation,With reuse,2021-05-01,0,ARIMA,7.545109652085181,0.0,36.0
+Validation,With reuse,2021-06-01,0,ARIMA,10.630842127663572,0.0,36.0
+Validation,With reuse,2020-01-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-02-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-03-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-04-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-05-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-06-01,1,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-07-01,1,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-08-01,1,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-09-01,1,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-10-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-11-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-12-01,0,Calendar-month frequency,,0.14285714285714285,84.0
+Validation,With reuse,2021-01-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2021-02-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2021-03-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2021-04-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2021-05-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2021-06-01,0,Calendar-month frequency,,0.0,84.0
+Validation,With reuse,2020-01-01,0,Previous-month balance rule,6.842063148796856,,
+Validation,With reuse,2020-02-01,0,Previous-month balance rule,4.592460853523938,,
+Validation,With reuse,2020-03-01,0,Previous-month balance rule,2.71039594867493,,
+Validation,With reuse,2020-04-01,0,Previous-month balance rule,8.144460137301046,,
+Validation,With reuse,2020-05-01,0,Previous-month balance rule,13.91046422057562,,
+Validation,With reuse,2020-06-01,1,Previous-month balance rule,7.418359591969556,,
+Validation,With reuse,2020-07-01,1,Previous-month balance rule,-0.519928325986168,,
+Validation,With reuse,2020-08-01,1,Previous-month balance rule,-1.0991558197293507,,
+Validation,With reuse,2020-09-01,1,Previous-month balance rule,-1.348356354257557,,
+Validation,With reuse,2020-10-01,0,Previous-month balance rule,-0.8201075517032215,,
+Validation,With reuse,2020-11-01,0,Previous-month balance rule,0.3845996085044172,,
+Validation,With reuse,2020-12-01,0,Previous-month balance rule,3.073385784207976,,
+Validation,With reuse,2021-01-01,0,Previous-month balance rule,5.1840596344280145,,
+Validation,With reuse,2021-02-01,0,Previous-month balance rule,12.201058826414418,,
+Validation,With reuse,2021-03-01,0,Previous-month balance rule,17.534072801060912,,
+Validation,With reuse,2021-04-01,0,Previous-month balance rule,16.99365918265682,,
+Validation,With reuse,2021-05-01,0,Previous-month balance rule,9.396891299169965,,
+Validation,With reuse,2021-06-01,0,Previous-month balance rule,9.246771438065352,,
+Test,Without reuse,2021-07-01,0,NeuralProphet,12.536910913853665,0.0,54.0
+Test,Without reuse,2021-08-01,0,NeuralProphet,6.907084627909513,0.05,54.0
+Test,Without reuse,2021-09-01,0,NeuralProphet,1.944215841333041,0.45,54.0
+Test,Without reuse,2021-10-01,0,NeuralProphet,3.7881347986995824,0.15,54.0
+Test,Without reuse,2021-11-01,0,NeuralProphet,17.46042358858007,0.0,54.0
+Test,Without reuse,2021-12-01,0,NeuralProphet,13.848133244993136,0.0,54.0
+Test,Without reuse,2022-01-01,0,NeuralProphet,21.805588148227745,0.0,54.0
+Test,Without reuse,2022-02-01,0,NeuralProphet,14.611138122209818,0.0,54.0
+Test,Without reuse,2022-03-01,0,NeuralProphet,6.416192707919437,0.05,54.0
+Test,Without reuse,2022-04-01,0,NeuralProphet,17.414040762797647,0.0,54.0
+Test,Without reuse,2022-05-01,0,NeuralProphet,16.110859337554302,0.0,54.0
+Test,Without reuse,2022-06-01,0,NeuralProphet,14.062397029094146,0.0,54.0
+Test,Without reuse,2022-07-01,0,NeuralProphet,11.29611179793984,0.0,54.0
+Test,Without reuse,2022-08-01,0,NeuralProphet,6.206965253112254,0.05,54.0
+Test,Without reuse,2022-09-01,0,NeuralProphet,4.388231207571815,0.1,54.0
+Test,Without reuse,2022-10-01,0,NeuralProphet,4.604071846724185,0.1,54.0
+Test,Without reuse,2022-11-01,1,NeuralProphet,4.210303864487387,0.1,54.0
+Test,Without reuse,2022-12-01,1,NeuralProphet,4.2872603628629875,0.1,54.0
+Test,Without reuse,2021-07-01,0,SARIMA,8.256227976970772,0.0,54.0
+Test,Without reuse,2021-08-01,0,SARIMA,4.357156463374596,0.05,54.0
+Test,Without reuse,2021-09-01,0,SARIMA,3.307725744894741,0.35,54.0
+Test,Without reuse,2021-10-01,0,SARIMA,3.8068437458496764,0.2,54.0
+Test,Without reuse,2021-11-01,0,SARIMA,14.580401468860511,0.0,54.0
+Test,Without reuse,2021-12-01,0,SARIMA,13.690213254743437,0.0,54.0
+Test,Without reuse,2022-01-01,0,SARIMA,21.227413209396268,0.0,54.0
+Test,Without reuse,2022-02-01,0,SARIMA,16.23394017063901,0.0,54.0
+Test,Without reuse,2022-03-01,0,SARIMA,7.204961091180883,0.0,54.0
+Test,Without reuse,2022-04-01,0,SARIMA,19.610812412420078,0.0,54.0
+Test,Without reuse,2022-05-01,0,SARIMA,12.351861295440454,0.0,54.0
+Test,Without reuse,2022-06-01,0,SARIMA,11.689012579640302,0.0,54.0
+Test,Without reuse,2022-07-01,0,SARIMA,7.67227092486203,0.0,54.0
+Test,Without reuse,2022-08-01,0,SARIMA,4.077135339867385,0.15,54.0
+Test,Without reuse,2022-09-01,0,SARIMA,5.160936096512773,0.0,54.0
+Test,Without reuse,2022-10-01,0,SARIMA,4.570973293708596,0.05,54.0
+Test,Without reuse,2022-11-01,1,SARIMA,7.6559359931372635,0.0,54.0
+Test,Without reuse,2022-12-01,1,SARIMA,3.628079058109271,0.3,54.0
+Test,Without reuse,2021-07-01,0,ARIMA,9.315126541553322,0.0,54.0
+Test,Without reuse,2021-08-01,0,ARIMA,6.252677828195287,0.05,54.0
+Test,Without reuse,2021-09-01,0,ARIMA,4.202507281970175,0.3,54.0
+Test,Without reuse,2021-10-01,0,ARIMA,5.069560874480869,0.1,54.0
+Test,Without reuse,2021-11-01,0,ARIMA,13.574041705698873,0.0,54.0
+Test,Without reuse,2021-12-01,0,ARIMA,14.431543737631419,0.0,54.0
+Test,Without reuse,2022-01-01,0,ARIMA,22.658993822436017,0.0,54.0
+Test,Without reuse,2022-02-01,0,ARIMA,12.515338442058503,0.0,54.0
+Test,Without reuse,2022-03-01,0,ARIMA,4.736806431635732,0.15,54.0
+Test,Without reuse,2022-04-01,0,ARIMA,19.62964328149541,0.0,54.0
+Test,Without reuse,2022-05-01,0,ARIMA,10.953451024185794,0.0,54.0
+Test,Without reuse,2022-06-01,0,ARIMA,14.795995542257906,0.0,54.0
+Test,Without reuse,2022-07-01,0,ARIMA,9.005586893503688,0.0,54.0
+Test,Without reuse,2022-08-01,0,ARIMA,6.253480292718603,0.05,54.0
+Test,Without reuse,2022-09-01,0,ARIMA,6.262856745294004,0.05,54.0
+Test,Without reuse,2022-10-01,0,ARIMA,5.439656333162952,0.1,54.0
+Test,Without reuse,2022-11-01,1,ARIMA,6.228527355914718,0.05,54.0
+Test,Without reuse,2022-12-01,1,ARIMA,3.0497828365930224,0.45,54.0
+Test,Without reuse,2021-07-01,0,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2021-08-01,0,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2021-09-01,0,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2021-10-01,0,Calendar-month frequency,,0.0,102.0
+Test,Without reuse,2021-11-01,0,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2021-12-01,0,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2022-01-01,0,Calendar-month frequency,,0.0,102.0
+Test,Without reuse,2022-02-01,0,Calendar-month frequency,,0.0,102.0
+Test,Without reuse,2022-03-01,0,Calendar-month frequency,,0.0,102.0
+Test,Without reuse,2022-04-01,0,Calendar-month frequency,,0.0,102.0
+Test,Without reuse,2022-05-01,0,Calendar-month frequency,,0.0,102.0
+Test,Without reuse,2022-06-01,0,Calendar-month frequency,,0.1111111111111111,102.0
+Test,Without reuse,2022-07-01,0,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2022-08-01,0,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2022-09-01,0,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2022-10-01,0,Calendar-month frequency,,0.0,102.0
+Test,Without reuse,2022-11-01,1,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2022-12-01,1,Calendar-month frequency,,0.125,102.0
+Test,Without reuse,2021-07-01,0,Previous-month balance rule,9.783072807098499,,
+Test,Without reuse,2021-08-01,0,Previous-month balance rule,5.409963603080195,,
+Test,Without reuse,2021-09-01,0,Previous-month balance rule,1.1540389430455764,,
+Test,Without reuse,2021-10-01,0,Previous-month balance rule,0.921100102547541,,
+Test,Without reuse,2021-11-01,0,Previous-month balance rule,11.254763497579123,,
+Test,Without reuse,2021-12-01,0,Previous-month balance rule,17.584834407690163,,
+Test,Without reuse,2022-01-01,0,Previous-month balance rule,27.03658809643223,,
+Test,Without reuse,2022-02-01,0,Previous-month balance rule,20.491260254080533,,
+Test,Without reuse,2022-03-01,0,Previous-month balance rule,5.365271707972003,,
+Test,Without reuse,2022-04-01,0,Previous-month balance rule,17.52693280973661,,
+Test,Without reuse,2022-05-01,0,Previous-month balance rule,17.051547458248947,,
+Test,Without reuse,2022-06-01,0,Previous-month balance rule,15.843443965628044,,
+Test,Without reuse,2022-07-01,0,Previous-month balance rule,11.85162552930868,,
+Test,Without reuse,2022-08-01,0,Previous-month balance rule,4.8048012983980115,,
+Test,Without reuse,2022-09-01,0,Previous-month balance rule,3.215511291942279,,
+Test,Without reuse,2022-10-01,0,Previous-month balance rule,2.3397860362955614,,
+Test,Without reuse,2022-11-01,1,Previous-month balance rule,2.6935401870426956,,
+Test,Without reuse,2022-12-01,1,Previous-month balance rule,-0.46626395332844994,,
+Test,With reuse,2021-07-01,0,NeuralProphet,12.676340867680521,0.0,54.0
+Test,With reuse,2021-08-01,0,NeuralProphet,7.053088560397848,0.05,54.0
+Test,With reuse,2021-09-01,0,NeuralProphet,2.0782437974535393,0.45,54.0
+Test,With reuse,2021-10-01,0,NeuralProphet,3.8558513926579314,0.15,54.0
+Test,With reuse,2021-11-01,0,NeuralProphet,17.527775567409186,0.0,54.0
+Test,With reuse,2021-12-01,0,NeuralProphet,13.9234009483988,0.0,54.0
+Test,With reuse,2022-01-01,0,NeuralProphet,21.877537064188928,0.0,54.0
+Test,With reuse,2022-02-01,0,NeuralProphet,14.685259535327637,0.0,54.0
+Test,With reuse,2022-03-01,0,NeuralProphet,6.479132518477482,0.05,54.0
+Test,With reuse,2022-04-01,0,NeuralProphet,17.548008476148006,0.0,54.0
+Test,With reuse,2022-05-01,0,NeuralProphet,16.236664832612725,0.0,54.0
+Test,With reuse,2022-06-01,0,NeuralProphet,14.20579835991148,0.0,54.0
+Test,With reuse,2022-07-01,0,NeuralProphet,11.435541751766696,0.0,54.0
+Test,With reuse,2022-08-01,0,NeuralProphet,6.352969185600589,0.05,54.0
+Test,With reuse,2022-09-01,0,NeuralProphet,4.522259163692313,0.1,54.0
+Test,With reuse,2022-10-01,0,NeuralProphet,4.671788440682534,0.05,54.0
+Test,With reuse,2022-11-01,1,NeuralProphet,4.277655843316503,0.1,54.0
+Test,With reuse,2022-12-01,1,NeuralProphet,4.362528066268652,0.1,54.0
+Test,With reuse,2021-07-01,0,SARIMA,8.395657930797627,0.0,54.0
+Test,With reuse,2021-08-01,0,SARIMA,4.503160395862931,0.05,54.0
+Test,With reuse,2021-09-01,0,SARIMA,3.4417537010152395,0.3,54.0
+Test,With reuse,2021-10-01,0,SARIMA,3.8745603398080255,0.2,54.0
+Test,With reuse,2021-11-01,0,SARIMA,14.647753447689627,0.0,54.0
+Test,With reuse,2021-12-01,0,SARIMA,13.765480958149102,0.0,54.0
+Test,With reuse,2022-01-01,0,SARIMA,21.29936212535745,0.0,54.0
+Test,With reuse,2022-02-01,0,SARIMA,16.308061583756828,0.0,54.0
+Test,With reuse,2022-03-01,0,SARIMA,7.267900901738928,0.0,54.0
+Test,With reuse,2022-04-01,0,SARIMA,19.744780125770436,0.0,54.0
+Test,With reuse,2022-05-01,0,SARIMA,12.477666790498876,0.0,54.0
+Test,With reuse,2022-06-01,0,SARIMA,11.832413910457635,0.0,54.0
+Test,With reuse,2022-07-01,0,SARIMA,7.811700878688885,0.0,54.0
+Test,With reuse,2022-08-01,0,SARIMA,4.22313927235572,0.1,54.0
+Test,With reuse,2022-09-01,0,SARIMA,5.294964052633271,0.0,54.0
+Test,With reuse,2022-10-01,0,SARIMA,4.638689887666945,0.05,54.0
+Test,With reuse,2022-11-01,1,SARIMA,7.723287971966379,0.0,54.0
+Test,With reuse,2022-12-01,1,SARIMA,3.703346761514936,0.25,54.0
+Test,With reuse,2021-07-01,0,ARIMA,9.454556495380178,0.0,54.0
+Test,With reuse,2021-08-01,0,ARIMA,6.398681760683622,0.05,54.0
+Test,With reuse,2021-09-01,0,ARIMA,4.336535238090673,0.3,54.0
+Test,With reuse,2021-10-01,0,ARIMA,5.137277468439218,0.1,54.0
+Test,With reuse,2021-11-01,0,ARIMA,13.641393684527989,0.0,54.0
+Test,With reuse,2021-12-01,0,ARIMA,14.506811441037083,0.0,54.0
+Test,With reuse,2022-01-01,0,ARIMA,22.7309427383972,0.0,54.0
+Test,With reuse,2022-02-01,0,ARIMA,12.589459855176322,0.0,54.0
+Test,With reuse,2022-03-01,0,ARIMA,4.799746242193777,0.15,54.0
+Test,With reuse,2022-04-01,0,ARIMA,19.76361099484577,0.0,54.0
+Test,With reuse,2022-05-01,0,ARIMA,11.079256519244217,0.0,54.0
+Test,With reuse,2022-06-01,0,ARIMA,14.93939687307524,0.0,54.0
+Test,With reuse,2022-07-01,0,ARIMA,9.145016847330544,0.0,54.0
+Test,With reuse,2022-08-01,0,ARIMA,6.399484225206938,0.05,54.0
+Test,With reuse,2022-09-01,0,ARIMA,6.396884701414502,0.05,54.0
+Test,With reuse,2022-10-01,0,ARIMA,5.507372927121301,0.1,54.0
+Test,With reuse,2022-11-01,1,ARIMA,6.295879334743834,0.05,54.0
+Test,With reuse,2022-12-01,1,ARIMA,3.1250505399986874,0.45,54.0
+Test,With reuse,2021-07-01,0,Calendar-month frequency,,0.125,102.0
+Test,With reuse,2021-08-01,0,Calendar-month frequency,,0.125,102.0
+Test,With reuse,2021-09-01,0,Calendar-month frequency,,0.125,102.0
+Test,With reuse,2021-10-01,0,Calendar-month frequency,,0.0,102.0
+Test,With reuse,2021-11-01,0,Calendar-month frequency,,0.0,102.0
+Test,With reuse,2021-12-01,0,Calendar-month frequency,,0.125,102.0
+Test,With reuse,2022-01-01,0,Calendar-month frequency,,0.0,102.0
+Test,With reuse,2022-02-01,0,Calendar-month frequency,,0.0,102.0
+Test,With reuse,2022-03-01,0,Calendar-month frequency,,0.0,102.0
+Test,With reuse,2022-04-01,0,Calendar-month frequency,,0.0,102.0
+Test,With reuse,2022-05-01,0,Calendar-month frequency,,0.0,102.0
+Test,With reuse,2022-06-01,0,Calendar-month frequency,,0.1111111111111111,102.0
+Test,With reuse,2022-07-01,0,Calendar-month frequency,,0.125,102.0
+Test,With reuse,2022-08-01,0,Calendar-month frequency,,0.125,102.0
+Test,With reuse,2022-09-01,0,Calendar-month frequency,,0.125,102.0
+Test,With reuse,2022-10-01,0,Calendar-month frequency,,0.0,102.0
+Test,With reuse,2022-11-01,1,Calendar-month frequency,,0.0,102.0
+Test,With reuse,2022-12-01,1,Calendar-month frequency,,0.125,102.0
+Test,With reuse,2021-07-01,0,Previous-month balance rule,9.922502760925354,,
+Test,With reuse,2021-08-01,0,Previous-month balance rule,5.55596753556853,,
+Test,With reuse,2021-09-01,0,Previous-month balance rule,1.2880668991660746,,
+Test,With reuse,2021-10-01,0,Previous-month balance rule,0.9888166965058902,,
+Test,With reuse,2021-11-01,0,Previous-month balance rule,11.32211547640824,,
+Test,With reuse,2021-12-01,0,Previous-month balance rule,17.660102111095828,,
+Test,With reuse,2022-01-01,0,Previous-month balance rule,27.108537012393413,,
+Test,With reuse,2022-02-01,0,Previous-month balance rule,20.565381667198352,,
+Test,With reuse,2022-03-01,0,Previous-month balance rule,5.4282115185300475,,
+Test,With reuse,2022-04-01,0,Previous-month balance rule,17.66090052308697,,
+Test,With reuse,2022-05-01,0,Previous-month balance rule,17.17735295330737,,
+Test,With reuse,2022-06-01,0,Previous-month balance rule,15.986845296445377,,
+Test,With reuse,2022-07-01,0,Previous-month balance rule,11.991055483135536,,
+Test,With reuse,2022-08-01,0,Previous-month balance rule,4.950805230886346,,
+Test,With reuse,2022-09-01,0,Previous-month balance rule,3.3495392480627775,,
+Test,With reuse,2022-10-01,0,Previous-month balance rule,2.4075026302539104,,
+Test,With reuse,2022-11-01,1,Previous-month balance rule,2.7608921658718115,,
+Test,With reuse,2022-12-01,1,Previous-month balance rule,-0.39099624992278503,,
