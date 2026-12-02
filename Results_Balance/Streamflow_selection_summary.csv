@@ -1,0 +1,24 @@
+Method,Config,RMSE_mean,RMSE_sd
+Flow persistence + MEF,{},4.755956077812566,0.7876782049935009
+Log-ARX flow (lagged P) + MEF,"{""order"": [1, 0, 1], ""seasonal"": [1, 0, 0, 12]}",3.693118192805277,0.3816160344911404
+Log-ARX flow (lagged P) + MEF,"{""order"": [1, 0, 1], ""seasonal"": [0, 0, 0, 0]}",3.7108607569440832,0.17496917860249653
+Log-ARX flow (lagged P) + MEF,"{""order"": [2, 0, 1], ""seasonal"": [0, 0, 0, 0]}",3.7132835882424566,0.3068491982540875
+Log-ARX flow (lagged P) + MEF,"{""order"": [2, 0, 1], ""seasonal"": [1, 0, 1, 12]}",3.7186802885495744,0.2824810714248057
+Log-ARX flow (lagged P) + MEF,"{""order"": [2, 0, 1], ""seasonal"": [1, 0, 0, 12]}",3.723059088807299,0.30988755199728424
+Log-ARX flow (lagged P) + MEF,"{""order"": [1, 0, 1], ""seasonal"": [1, 0, 1, 12]}",3.7292349335165653,0.31794934003098635
+Log-ARX flow (lagged P) + MEF,"{""order"": [1, 0, 0], ""seasonal"": [1, 0, 1, 12]}",3.7435189820790082,0.6388555079676514
+Log-ARX flow (lagged P) + MEF,"{""order"": [1, 0, 0], ""seasonal"": [1, 0, 0, 12]}",3.7500618980285574,0.6855945480650103
+Log-ARX flow (lagged P) + MEF,"{""order"": [1, 0, 0], ""seasonal"": [0, 0, 0, 0]}",3.8746466187383013,0.31487487243811435
+Log-SARIMA flow + MEF,"{""order"": [1, 0, 1], ""seasonal"": [0, 0, 0, 0]}",3.6887739814096325,0.7999720316713631
+Log-SARIMA flow + MEF,"{""order"": [1, 0, 1], ""seasonal"": [1, 0, 0, 12]}",3.7633854408675647,0.7962552696155345
+Log-SARIMA flow + MEF,"{""order"": [1, 0, 1], ""seasonal"": [1, 0, 1, 12]}",3.808668708590894,0.9287424333276281
+Log-SARIMA flow + MEF,"{""order"": [2, 0, 1], ""seasonal"": [1, 0, 0, 12]}",3.810426874115484,0.8586153529601325
+Log-SARIMA flow + MEF,"{""order"": [2, 0, 1], ""seasonal"": [1, 0, 1, 12]}",3.8336524495859154,0.9336730859174752
+Log-SARIMA flow + MEF,"{""order"": [2, 0, 1], ""seasonal"": [0, 0, 0, 0]}",4.079937653316736,1.079717819628955
+Log-SARIMA flow + MEF,"{""order"": [1, 0, 0], ""seasonal"": [1, 0, 1, 12]}",4.250068133860672,0.8907230280108324
+Log-SARIMA flow + MEF,"{""order"": [1, 0, 0], ""seasonal"": [0, 0, 0, 0]}",4.268319416414155,0.9422864246718097
+Log-SARIMA flow + MEF,"{""order"": [1, 0, 0], ""seasonal"": [1, 0, 0, 12]}",4.335386432429144,0.8369252048588935
+NeuralProphet flow + MEF,"{""n_lags"": 3, ""hidden"": [4], ""learning_rate"": 0.01, ""yearly"": false, ""growth"": ""off""}",4.070702693544882,1.2527370455956095
+Random forest flow + MEF,"{""min_samples_leaf"": 5}",4.6702993877014825,0.9268946941361269
+Random forest flow + MEF,"{""min_samples_leaf"": 3}",5.258086947258772,1.4835602523936975
+Random forest flow + MEF,"{""min_samples_leaf"": 1}",7.810955081532204,5.457300603887447

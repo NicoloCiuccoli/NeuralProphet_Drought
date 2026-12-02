@@ -1,0 +1,4 @@
+Target,Nominal_coverage,Calibration_months,Half_width,Test_months,Empirical_coverage,Months_outside
+SPI3,0.9,120,1.060460577040903,128,0.9140625,11
+SPEI3,0.9,120,0.9286014361869492,128,0.875,16
+Q_Disp,0.9,36,7.080142117163274,18,0.7777777777777778,4
